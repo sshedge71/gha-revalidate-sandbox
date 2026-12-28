@@ -1,0 +1,8 @@
+name: Revalidate probe
+on: pull_request
+permissions: {}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: sshedge71/gha-revalidate-sandbox/.github/actions/nested@f99c1f32cbb889e66a970a02289da84d8e9b1517
